@@ -1,0 +1,6 @@
+# compiled files
+*.exe
+*.o
+*.obj
+build/
+my-build/
